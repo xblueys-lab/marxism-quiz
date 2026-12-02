@@ -1,0 +1,19 @@
+{
+  "name": "马原期末专项刷题与特征记忆系统",
+  "short_name": "马原刷题",
+  "description": "Mobile-First 马克思主义基本原理期末专项刷题、多维特征记忆、错题强化与模拟考试",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8FAFC",
+  "theme_color": "#2563EB",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
